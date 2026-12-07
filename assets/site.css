@@ -80,7 +80,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .band h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.6rem, 3vw, 2rem); letter-spacing: -.02em; line-height: 1.15; margin: 0 0 10px; text-wrap: balance; }
 .band p, .band li { color: var(--ink-2); max-width: 62ch; }
 .points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 22px; }
-.points h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; margin: 0 0 6px; color: var(--ink); }
+.points h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; margin: 0 0 6px; color: var(--ink); text-wrap: balance; }
 .points p { margin: 0; }
 .anki { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 48px); align-items: center; }
 .anki video, .anki img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--rule); box-shadow: var(--shadow); background: #f2f4f1; }
