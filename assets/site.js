@@ -31,6 +31,7 @@
   // Shows example i: the word is highlighted, then the card comes in.
   function show(i) {
     current = i;
+    if (voice) { voice.pause(); playing.removeAttribute("data-state"); voice = playing = null; }
     lights.forEach(clearTimeout);
     tabs.forEach(function (t, j) {
       var on = j === i;
@@ -74,6 +75,23 @@
   start();
   window.addEventListener("resize", place);
   if (document.fonts) document.fonts.ready.then(place);
+
+  // The speaker on each card plays that word's recording, made by Sowie's server.
+  var voice = null, playing = null;
+  Array.prototype.forEach.call(document.querySelectorAll(".sw-audio[data-src]"), function (button) {
+    button.addEventListener("click", function () {
+      if (voice) { voice.pause(); playing.removeAttribute("data-state"); }
+      if (playing === button) { voice = playing = null; return; }
+      voice = new Audio(button.getAttribute("data-src"));
+      playing = button;
+      button.setAttribute("data-state", "playing");
+      var done = function () { if (playing === button) { button.removeAttribute("data-state"); voice = playing = null; } };
+      voice.addEventListener("ended", done);
+      voice.addEventListener("error", done);
+      voice.play().catch(done);
+      stop();
+    });
+  });
 
   // The Anki clip plays by itself unless the reader has asked for less motion.
   var clip = document.querySelector(".anki video");
