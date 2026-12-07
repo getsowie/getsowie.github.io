@@ -99,6 +99,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .foot { border-top: 1px solid var(--rule); padding-block: 28px 40px; color: var(--ink-3); font-size: .88rem; display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
 .foot a { color: var(--ink-2); }
 .foot nav { display: flex; gap: 18px; flex-wrap: wrap; }
+.credit { display: grid; gap: 4px; }
+.credit .small { font-size: .8rem; }
 
 /* Reading pages (privacy) */
 .doc { max-width: 720px; padding-block: 16px 56px; }
