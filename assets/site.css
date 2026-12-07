@@ -36,13 +36,22 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 [data-theme="dark"] .navlinks .cta { color: #0d0f1c; }
 
 /* Hero */
-.hero { text-align: center; display: grid; justify-items: center; padding-block: clamp(24px, 5vw, 56px) clamp(36px, 6vw, 72px); }
+.hero { text-align: center; display: grid; justify-items: center; gap: 36px; padding-block: clamp(24px, 5vw, 56px) clamp(36px, 6vw, 72px); }
+.pitch, .demo { min-width: 0; display: grid; justify-items: center; }
+.demo { width: 100%; }
+@media (min-width: 900px) {
+  .hero { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 5vw, 64px); padding-block: clamp(40px, 7vw, 96px); }
+  .pitch { text-align: left; justify-items: start; }
+  .hero .pitch h1 { font-size: clamp(2.2rem, 3.6vw, 2.75rem); }
+  .pitch .lede { margin-left: 0; }
+  .hero--flip .pitch { order: 2; }
+}
 .tabs { display: inline-flex; gap: 4px; background: var(--card); border: 1px solid var(--rule); border-radius: 999px; padding: 4px; flex-wrap: wrap; justify-content: center; }
 .tabs button { font: inherit; font-size: .92rem; border: 0; background: none; color: var(--ink-2); border-radius: 999px; padding: 6px 15px; cursor: pointer; }
 .tabs button[aria-selected="true"] { background: var(--indigo); color: #fff; }
 [data-theme="dark"] .tabs button[aria-selected="true"] { color: #0d0f1c; }
 .tabnote { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 10px 0 12px; min-height: 1.6em; }
-.stage { display: grid; width: min(580px, 100%); margin-bottom: 36px; text-align: left; }
+.stage { display: grid; width: min(580px, 100%); margin: 0; text-align: left; }
 .panel { grid-area: 1 / 1; background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 26px 28px 30px; transition: opacity .25s ease; }
 .panel.off { opacity: 0; visibility: hidden; }
 .article { font-size: 1.25rem; margin: 0; color: var(--ink); }
