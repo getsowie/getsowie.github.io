@@ -79,8 +79,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .eyebrow { font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ochre); margin: 0 0 6px; }
 .band h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.6rem, 3vw, 2rem); letter-spacing: -.02em; line-height: 1.15; margin: 0 0 10px; text-wrap: balance; }
 .band p, .band li { color: var(--ink-2); max-width: 62ch; }
-.points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 22px; }
-.points h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; margin: 0 0 6px; color: var(--ink); text-wrap: balance; }
+.points { list-style: none; padding: 0; margin: 26px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; counter-reset: point; }
+.points li { counter-increment: point; border-top: 2px solid var(--indigo); padding-top: 14px; }
+.points li::before { content: "0" counter(point); display: block; font-family: var(--font-mono); font-size: 11px; letter-spacing: .14em; color: var(--indigo); margin-bottom: 8px; }
+.points h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.2rem; margin: 0 0 6px; color: var(--ink); }
 .points p { margin: 0; }
 .anki { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 4vw, 48px); align-items: center; }
 .anki video, .anki img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--rule); box-shadow: var(--shadow); background: #f2f4f1; }
