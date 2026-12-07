@@ -100,7 +100,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .foot a { color: var(--ink-2); }
 .foot nav { display: flex; gap: 18px; flex-wrap: wrap; }
 .credit { display: grid; gap: 4px; }
-.credit .small { font-size: .8rem; }
 
 /* Reading pages (privacy) */
 .doc { max-width: 720px; padding-block: 16px 56px; }
