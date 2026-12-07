@@ -71,7 +71,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .js .panel.shown .pop { visibility: visible; }
 .hero h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.85rem, 5vw, 3.3rem); line-height: 1.07; letter-spacing: -.025em; margin: 0 0 14px; text-wrap: balance; }
 .lede { font-size: 1.1rem; color: var(--ink-2); max-width: 54ch; margin: 0 auto 24px; text-wrap: pretty; }
-.small-print { color: var(--ink-3); font-size: .86rem; margin: 12px 0 0; }
 @media (prefers-reduced-motion: reduce) { .panel, .js .hl { transition: none; } }
 
 /* Bands */
