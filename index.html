@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Sowie: understand every word you read</title>
+<meta name="description" content="Highlight a word on any page. Sowie picks the meaning that fits from a real dictionary, explains it in your language, and saves it to Anki in one click.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
+<link rel="preload" href="/assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/card.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/"><img class="logo-light" src="/assets/logo.svg" width="30" height="30" alt=""><img class="logo-dark" src="/assets/logo-dark.svg" width="30" height="30" alt=""><b>sowie</b></a>
+  <span class="navlinks"><a class="hide-narrow" href="#anki">Anki</a><a class="hide-narrow" href="#faq">FAQ</a><a href="/privacy/">Privacy</a><a class="cta" href="STORE_URL">Add to Chrome</a></span>
+</nav>
+<main id="main">
+<header class="hero">
+  <div class="tabs" role="tablist" aria-label="Example language"><button type="button" role="tab" id="t-ja" aria-controls="p-ja" aria-selected="true" tabindex="0" data-note="Japanese → English"><span lang="ja">日本語</span></button><button type="button" role="tab" id="t-fr" aria-controls="p-fr" aria-selected="false" tabindex="-1" data-note="French → English"><span lang="fr">Français</span></button><button type="button" role="tab" id="t-zh" aria-controls="p-zh" aria-selected="false" tabindex="-1" data-note="Chinese → English"><span lang="zh-Hans">中文</span></button><button type="button" role="tab" id="t-en" aria-controls="p-en" aria-selected="false" tabindex="-1" data-note="English → Chinese"><span lang="en">English</span></button></div>
+  <p class="tabnote" id="tabnote" aria-live="polite">Japanese → English</p>
+  <div class="stage"><div class="panel" id="p-ja" role="tabpanel" aria-labelledby="t-ja"><p class="article" lang="ja">朝、目が覚めると、窓から<span class="hl">木漏れ日</span>が差し込んでいた。</p><div class="pop" inert><article class="sw-card demo-card"><div class="sw-seg sw-seg--source"><div class="sw-hw"><span class="sw-headword sw-headword--wash big" lang="ja">木漏れ日</span><span class="sw-spacer"></span><span class="sw-ipa" lang="ja">こもれび</span><button type="button" class="sw-audio" aria-label="Play pronunciation"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 2.5v11a.6.6 0 01-1 .43L3.8 11H2a1 1 0 01-1-1V6a1 1 0 011-1h1.8L7 2.07A.6.6 0 018 2.5zM10.5 5.6a.6.6 0 01.85 0 3.4 3.4 0 010 4.8.6.6 0 11-.85-.85 2.2 2.2 0 000-3.1.6.6 0 010-.85z"/></svg></button></div></div><div class="sw-seg sw-seg--target"><p class="sw-explanation" lang="en">Light that shines down through the leaves and branches of trees, creating a pattern of sun and shade on the ground. This is often noticed in forests or parks on sunny days.</p><div class="sw-attribution"><span><a>JMdict</a><span class="sw-ext"> ↗</span></span></div></div><div class="sw-foot"><details class="sw-drawer"><summary>More details</summary></details><div class="sw-foot-save"><button type="button" class="sw-save-text"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.2L9.53 6.3 13.9 6.48 10.47 9.2 11.64 13.42 8 11 4.36 13.42 5.53 9.2 2.1 6.48 6.47 6.3Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span>Save</span></button></div></div></article></div></div><div class="panel off" id="p-fr" role="tabpanel" aria-labelledby="t-fr"><p class="article" lang="fr">Le dimanche, j’aime <span class="hl">flâner</span> le long de la Seine.</p><div class="pop" inert><article class="sw-card demo-card"><div class="sw-seg sw-seg--source"><div class="sw-hw"><span class="sw-headword sw-headword--wash" lang="fr">flâner</span><span class="sw-spacer"></span><span class="sw-ipa">/fla.ne/</span><button type="button" class="sw-audio" aria-label="Play pronunciation"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 2.5v11a.6.6 0 01-1 .43L3.8 11H2a1 1 0 01-1-1V6a1 1 0 011-1h1.8L7 2.07A.6.6 0 018 2.5zM10.5 5.6a.6.6 0 01.85 0 3.4 3.4 0 010 4.8.6.6 0 11-.85-.85 2.2 2.2 0 000-3.1.6.6 0 010-.85z"/></svg></button></div></div><div class="sw-seg sw-seg--target"><p class="sw-explanation" lang="en">To move slowly without a fixed plan, often enjoying the surroundings and taking time to look at things. This action is common when someone is exploring a city or a park in a relaxed way.</p><div class="sw-attribution"><span><a>Wiktionary</a><span class="sw-ext"> ↗</span></span></div></div><div class="sw-foot"><details class="sw-drawer"><summary>More details</summary></details><div class="sw-foot-save"><button type="button" class="sw-save-text"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.2L9.53 6.3 13.9 6.48 10.47 9.2 11.64 13.42 8 11 4.36 13.42 5.53 9.2 2.1 6.48 6.47 6.3Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span>Save</span></button></div></div></article></div></div><div class="panel off" id="p-zh" role="tabpanel" aria-labelledby="t-zh"><p class="article" lang="zh-Hans">比赛快开始了，大家<span class="hl">加油</span>！</p><div class="pop" inert><article class="sw-card demo-card"><div class="sw-seg sw-seg--source"><div class="sw-hw"><span class="sw-headword sw-headword--wash big" lang="zh-Hans">加油</span><span class="sw-spacer"></span><span class="sw-ipa" lang="zh-Latn-pinyin">jiā yóu</span><button type="button" class="sw-audio" aria-label="Play pronunciation"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 2.5v11a.6.6 0 01-1 .43L3.8 11H2a1 1 0 01-1-1V6a1 1 0 011-1h1.8L7 2.07A.6.6 0 018 2.5zM10.5 5.6a.6.6 0 01.85 0 3.4 3.4 0 010 4.8.6.6 0 11-.85-.85 2.2 2.2 0 000-3.1.6.6 0 010-.85z"/></svg></button></div></div><div class="sw-seg sw-seg--target"><p class="sw-explanation" lang="en">To encourage someone to keep trying harder or to support them when they are working on something difficult. People often say this to friends or teammates to give them motivation.</p><div class="sw-attribution"><span><a>CC-CEDICT</a><span class="sw-ext"> ↗</span></span></div></div><div class="sw-foot"><details class="sw-drawer"><summary>More details</summary></details><div class="sw-foot-save"><button type="button" class="sw-save-text"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.2L9.53 6.3 13.9 6.48 10.47 9.2 11.64 13.42 8 11 4.36 13.42 5.53 9.2 2.1 6.48 6.47 6.3Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span>Save</span></button></div></div></article></div></div><div class="panel off" id="p-en" role="tabpanel" aria-labelledby="t-en"><p class="article" lang="en">Finding that café was pure <span class="hl">serendipity</span>.</p><div class="pop" inert><article class="sw-card demo-card"><div class="sw-seg sw-seg--source"><div class="sw-hw"><span class="sw-headword sw-headword--wash" lang="en">serendipity</span><span class="sw-spacer"></span><span class="sw-ipa">/ˌsɛɹ.ənˈdɪp.ɪ.ti/</span><button type="button" class="sw-audio" aria-label="Play pronunciation"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 2.5v11a.6.6 0 01-1 .43L3.8 11H2a1 1 0 01-1-1V6a1 1 0 011-1h1.8L7 2.07A.6.6 0 018 2.5zM10.5 5.6a.6.6 0 01.85 0 3.4 3.4 0 010 4.8.6.6 0 11-.85-.85 2.2 2.2 0 000-3.1.6.6 0 010-.85z"/></svg></button></div></div><div class="sw-seg sw-seg--target"><p class="sw-explanation" lang="zh-Hans">意外的好运气，通常是在意想不到的情况下，通过敏锐的观察而发现的有益事物。这样的经历常常让人感到惊喜和快乐。</p><div class="sw-attribution"><span><a>Wiktionary</a><span class="sw-ext"> ↗</span></span></div></div><div class="sw-foot"><details class="sw-drawer"><summary>More details</summary></details><div class="sw-foot-save"><button type="button" class="sw-save-text"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.2L9.53 6.3 13.9 6.48 10.47 9.2 11.64 13.42 8 11 4.36 13.42 5.53 9.2 2.1 6.48 6.47 6.3Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg><span>Save</span></button></div></div></article></div></div></div>
+  <h1>Read anything.<br>Understand every word.</h1>
+  <p class="lede">Highlight a word on any page. Sowie picks the meaning that fits your sentence from a real dictionary, explains it in your language and says it out loud. Save it to Anki in one click.</p>
+  <a class="cta" href="STORE_URL">Add to Chrome, free</a>
+  <p class="small-print">No account · English, French, Chinese and Japanese</p>
+</header>
+
+<section class="band" aria-labelledby="how-h">
+  <p class="eyebrow">How it works</p>
+  <h2 id="how-h">A dictionary that reads the sentence too</h2>
+  <div class="points">
+    <div><h3>Meanings from real dictionaries</h3><p>Every meaning comes from Wiktionary, JMdict or CC-CEDICT. AI picks the one that fits your sentence and puts it in plain words. It never makes one up.</p></div>
+    <div><h3>In your language</h3><p>Words in English, French, Chinese and Japanese, explained in whichever of the four you read best. Each word comes with its reading or pinyin, and you can hear it said.</p></div>
+    <div><h3>Only what you highlight</h3><p>Sowie sees nothing until you highlight text and open it. It sends that text and its sentence, never the page’s address or your history.</p></div>
+  </div>
+</section>
+
+<section class="band" id="anki" aria-labelledby="anki-h">
+  <div class="anki">
+    <div>
+      <p class="eyebrow">Anki</p>
+      <h2 id="anki-h">Save a word, review it in Anki</h2>
+      <p>Press Save and the word goes straight into Anki on your computer, with its sentence, its explanation and a recording to play. Your notes never pass through Sowie’s server.</p>
+      <ol class="steps">
+        <li><span><strong>Open Anki</strong> on your computer. No Anki yet? <a href="https://apps.ankiweb.net/">Download it free</a>.</span></li>
+        <li><span><strong>Add AnkiConnect.</strong> In Anki, choose Tools › Add-ons › Get Add-ons, paste <code>2055492159</code>, then restart Anki.</span></li>
+        <li><span><strong>That’s it.</strong> Sowie connects by itself once Anki is open. Saving is optional; Sowie works without it.</span></li>
+      </ol>
+    </div>
+    <video muted loop playsinline preload="metadata" poster="/assets/anki-save.png" width="960" height="540" aria-label="A word saved from a Sowie card shows up as a note in Anki"><source src="/assets/anki-save.mp4" type="video/mp4"></video>
+  </div>
+</section>
+
+<section class="band" id="faq" aria-labelledby="faq-h">
+  <p class="eyebrow">Questions</p>
+  <h2 id="faq-h">Before you install</h2>
+  <div class="faq">
+    <details><summary>Is Sowie free?</summary><p>Yes. You get 150 lookups a day, with no account and no card details.</p></details>
+    <details><summary>Which languages does it know?</summary><p>English, French, Chinese and Japanese, in any direction: a French word explained in Chinese works as well as a Japanese word explained in English. Pick the language you want explanations in from Sowie’s settings.</p></details>
+    <details><summary>Where do the meanings come from?</summary><p>From open dictionaries: Wiktionary, JMdict and CC-CEDICT. Each card names the one it used. AI chooses the meaning that fits your sentence and rewrites it simply, but only from what the dictionary says.</p></details>
+    <details><summary>What does Sowie send, and to whom?</summary><p>Only the text you highlight and the sentence around it, and you can turn the sentence off. Never the page’s address or your browsing history. The <a href="/privacy/">privacy policy</a> has the details.</p></details>
+    <details><summary>Do I need Anki?</summary><p>No. Saving to Anki is optional. Without it, Sowie still explains every word you highlight.</p></details>
+    <details><summary>Which browsers?</summary><p>Chrome on a computer.</p></details>
+  </div>
+</section>
+
+<section class="band closing" aria-labelledby="go-h">
+  <h2 id="go-h">Highlight your first word</h2>
+  <p>Free, with no account to make.</p>
+  <a class="cta" href="STORE_URL">Add to Chrome</a>
+</section>
+</main>
+<footer class="foot">
+  <span>Sowie · made by Jacy Gao</span>
+  <nav aria-label="Footer"><a href="/privacy/">Privacy</a><a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a></nav>
+</footer>
+</div>
+<script src="/assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+/* Sowie Design System — generated from tokens.json */
+:root, [data-theme="light"] {
+  --paper: #f2f4f1;
+  --card: #ffffff;
+  --ink: #16182e;
+  --ink-2: #454c63;
+  --ink-3: #7c8397;
+  --indigo: #2e3a8c;
+  --indigo-wash: rgba(46,58,140,.11);
+  --ochre: #a8720c;
+  --ochre-wash: rgba(168,114,12,.13);
+  --rule: rgba(22,24,46,.10);
+  --surface-page: var(--paper);
+  --surface-card: var(--card);
+  --surface-raised: var(--card);
+  --text-body: var(--ink);
+  --text-secondary: var(--ink-2);
+  --text-meta: var(--ink-3);
+  --text-link: var(--indigo);
+  --border-hairline: var(--rule);
+  --border-focus: var(--indigo);
+  --accent-source: var(--indigo);
+  --accent-source-wash: var(--indigo-wash);
+  --accent-target: var(--ochre);
+  --accent-target-wash: var(--ochre-wash);
+  --spine-source: var(--indigo);
+  --spine-target: var(--ochre);
+  --spine-neutral: var(--rule);
+  --state-on: var(--ochre);
+  --highlight-selection: var(--indigo-wash);
+  --shadow: 0 1px 2px rgba(22,24,46,.06), 0 8px 24px -6px rgba(22,24,46,.16), 0 24px 48px -12px rgba(22,24,46,.10);
+  --shadow-trigger: 0 2px 10px rgba(22,24,46,.13);
+}
+[data-theme="dark"] {
+  --paper: #0d0f1c;
+  --card: #1a1d33;
+  --ink: #e8eaf2;
+  --ink-2: #a8aec4;
+  --ink-3: #6f7690;
+  --indigo: #93a2ff;
+  --indigo-wash: rgba(147,162,255,.16);
+  --ochre: #e0a94a;
+  --ochre-wash: rgba(224,169,74,.16);
+  --rule: rgba(232,234,242,.13);
+  --surface-page: var(--paper);
+  --surface-card: var(--card);
+  --surface-raised: var(--card);
+  --text-body: var(--ink);
+  --text-secondary: var(--ink-2);
+  --text-meta: var(--ink-3);
+  --text-link: var(--indigo);
+  --border-hairline: var(--rule);
+  --border-focus: var(--indigo);
+  --accent-source: var(--indigo);
+  --accent-source-wash: var(--indigo-wash);
+  --accent-target: var(--ochre);
+  --accent-target-wash: var(--ochre-wash);
+  --spine-source: var(--indigo);
+  --spine-target: var(--ochre);
+  --spine-neutral: var(--rule);
+  --state-on: var(--ochre);
+  --highlight-selection: var(--indigo-wash);
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px -6px rgba(0,0,0,.5), 0 24px 48px -12px rgba(0,0,0,.4);
+}
+:root {
+  --space-1: 2px;
+  --space-2: 5px;
+  --space-3: 7px;
+  --space-4: 9px;
+  --space-5: 11px;
+  --space-6: 14px;
+  --space-7: 16px;
+  --space-8: 22px;
+  --space-9: 26px;
+  --space-10: 34px;
+  --r: 10px;
+  --r-sm: 7px;
+  --r-md: 8px;
+  --r-btn: 6px;
+  --r-xs: 4px;
+  --r-hair: 3px;
+  --spine: 3px;
+  --card-w: 336px;
+  --popup-w: 360px;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Instrument Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+.headword { font-family: var(--font-display); font-size: 19px; line-height: 1.15; font-weight: 500; letter-spacing: -0.02em; }
+.explanation { font-family: var(--font-body); font-size: 14.5px; line-height: 1.6; }
+.ui { font-family: var(--font-body); font-size: 13.5px; line-height: 1.5; }
+.ui-small { font-family: var(--font-body); font-size: 12.5px; }
+.ipa { font-family: var(--font-mono); font-size: 12px; }
+.attribution { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.03em; }
+.block-label { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: 0.13em; }
+.eyebrow { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.14em; }
