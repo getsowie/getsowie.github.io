@@ -51,18 +51,28 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .tabs button[aria-selected="true"] { background: var(--indigo); color: #fff; }
 [data-theme="dark"] .tabs button[aria-selected="true"] { color: #0d0f1c; }
 .tabnote { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 10px 0 12px; min-height: 1.6em; }
-.stage { display: grid; width: min(580px, 100%); margin: 0; text-align: left; }
-.panel { grid-area: 1 / 1; background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 26px 28px 30px; transition: opacity .25s ease; }
+.stage { display: grid; width: min(560px, 100%); margin: 0; padding-bottom: 150px; text-align: left; }
+/* Each example is a faint page, its title and a sentence with grey lines below, with the card over it */
+.panel { grid-area: 1 / 1; position: relative; background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 22px 26px 26px; transition: opacity .25s ease; }
 .panel.off { opacity: 0; visibility: hidden; }
-.article { font-size: 1.25rem; margin: 0; color: var(--ink); }
-.hl { background: var(--indigo-wash); box-shadow: 0 0 0 2px var(--indigo-wash); border-radius: 2px; }
-.pop { margin: 16px 0 0 clamp(0px, 10%, 72px); }
-.demo-card { position: relative; margin: 0; max-width: 336px; width: 100%; text-align: left; }
+.ptitle { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; color: var(--ink-3); margin: 0 0 10px; }
+.article { font-size: 1.2rem; margin: 0; color: var(--ink); word-break: auto-phrase; }
+.hl { border-radius: 2px; background: var(--indigo-wash); }
+.ghost { display: grid; gap: 11px; margin-top: 16px; }
+.ghost i { display: block; height: 9px; border-radius: 5px; background: var(--rule); }
+.ghost i:nth-child(1) { width: 94%; } .ghost i:nth-child(2) { width: 88%; } .ghost i:nth-child(3) { width: 96%; } .ghost i:nth-child(4) { width: 55%; }
+.pop { position: absolute; top: 104px; left: clamp(12px, 14%, 90px); width: min(336px, calc(100% - 24px)); }
+.demo-card { position: relative; margin: 0; width: 100%; text-align: left; }
 .demo-card .sw-headword.big { font-size: 21px; }
-.hero h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.1rem, 5vw, 3.3rem); line-height: 1.07; letter-spacing: -.025em; margin: 0 0 14px; text-wrap: balance; }
+/* With scripts on, the word is highlighted first and the card comes in after it */
+.js .hl { background: linear-gradient(var(--indigo-wash), var(--indigo-wash)) no-repeat left / 0% 100%; transition: background-size .35s ease; }
+.js .panel.lit .hl { background-size: 100% 100%; }
+.js .pop { visibility: hidden; }
+.js .panel.shown .pop { visibility: visible; }
+.hero h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.85rem, 5vw, 3.3rem); line-height: 1.07; letter-spacing: -.025em; margin: 0 0 14px; text-wrap: balance; }
 .lede { font-size: 1.1rem; color: var(--ink-2); max-width: 54ch; margin: 0 auto 24px; text-wrap: pretty; }
 .small-print { color: var(--ink-3); font-size: .86rem; margin: 12px 0 0; }
-@media (prefers-reduced-motion: reduce) { .panel { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .panel, .js .hl { transition: none; } }
 
 /* Bands */
 .band { border-top: 1px solid var(--rule); padding-block: clamp(36px, 6vw, 72px); }
@@ -107,7 +117,7 @@ code { font-family: var(--font-mono); font-size: .9em; background: var(--indigo-
 
 @media (max-width: 760px) {
   .points, .anki { grid-template-columns: minmax(0, 1fr); }
-  .panel { padding: 20px 18px 22px; }
-  .pop { margin-left: 0; }
+  .panel { padding: 18px 18px 22px; }
+  .pop { left: 12px; }
   .navlinks .hide-narrow { display: none; }
 }
